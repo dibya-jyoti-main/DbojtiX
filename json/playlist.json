@@ -3,28 +3,13 @@
     "title": "IPTV PLAYLIST",
     "owner": "Dibya Jyoti Mahanta",
     "version": "2.0.0",
-    "generated": "2026-12-20 22:00:14"
+    "generated": "2026-12-21 02:14:40"
   },
   "channels": [
     {
       "title": "Welcome to PlayZ TV",
       "group": "Welcome to PlayZ TV | New App",
       "url": "https://playztv.pages.dev/promo/master.m3u8"
-    },
-    {
-      "title": "Sri Lanka vs India - Final - 20 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026",
-      "group": "Live Event",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807941~acl=/*~id=59838168693124633155406805378380~hmac=f40b23178f58965b8d66e52d78da7656e53fb64ff620f3404807250b3a1f9789"
-    },
-    {
-      "title": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27",
-      "group": "Live Event",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807941~acl=/*~id=59838168693124633155406805378380~hmac=f40b23178f58965b8d66e52d78da7656e53fb64ff620f3404807250b3a1f9789"
-    },
-    {
-      "title": "Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27",
-      "group": "Live Event",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797807941~acl=/*~id=59838168693124633155406805378380~hmac=f40b23178f58965b8d66e52d78da7656e53fb64ff620f3404807250b3a1f9789"
     },
     {
       "title": "Ekushey TV",
@@ -190,21 +175,6 @@
       "title": "w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/3a1de2e5-f8bd-4135-b823-b48b7c7b61e3.png\",[BD] EPL channel 1",
       "group": "[LIVE] BDIX ♛",
       "url": "https://mprod-cdn.toffeelive.com/live/match-1/index.m3u8"
-    },
-    {
-      "title": "w_300,q_85/Mi1QqZgBNnOkwJLWxggo/posters/fbb61316-1020-4f8c-bf9e-6a4b851f515d.png\",[BD] EPL channel 2",
-      "group": "[LIVE] BDIX ♛",
-      "url": "https://mprod-cdn.toffeelive.com/live/match-2/index.m3u8"
-    },
-    {
-      "title": "w_300,q_85/Pi1TqZgBNnOkwJLWVggf/posters/1f83e910-da5f-44fc-a439-82dab03e24b1.png\",[BD] EPL channel 3",
-      "group": "[LIVE] BDIX ♛",
-      "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8"
-    },
-    {
-      "title": "w_300,q_85/OyEz-ZgBEef-9-uVnhcx/posters/49ab8b8e-8021-456e-8be9-6deb73a649de.png\",[BD] EPL Channel 4",
-      "group": "[LIVE] BDIX ♛",
-      "url": "https://mprod-cdn.toffeelive.com/live/match-4/index.m3u8"
     },
     {
       "title": "w_300,q_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp\",[BD] Sony Ten Sports 1 HD",
@@ -1472,6 +1442,16 @@
       "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
     },
     {
+      "title": "Boishakhi TV",
+      "group": "Unknown",
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
+    },
+    {
+      "title": "Ekushey TV (480p)",
+      "group": "Unknown",
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8"
+    },
+    {
       "title": "Rajdhani TV (1080p)",
       "group": "Unknown",
       "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
@@ -1480,11 +1460,6 @@
       "title": "Rajdhani TV (1080p)",
       "group": "Unknown",
       "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
-    },
-    {
-      "title": "Ekushey TV (480p)",
-      "group": "Unknown",
-      "url": "https://ekusheyserver.com/etvlivesn.m3u8"
     },
     {
       "title": "Sananda TV",
@@ -1497,9 +1472,9 @@
       "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
     },
     {
-      "title": "Sony TV HD",
+      "title": "Pardesi TV",
       "group": "India",
-      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
+      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
     },
     {
       "title": "MTRSPT",
@@ -1507,14 +1482,14 @@
       "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
     },
     {
+      "title": "Sony TV HD",
+      "group": "India",
+      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
+    },
+    {
       "title": "Horse & Country",
       "group": "Sports",
       "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
-    },
-    {
-      "title": "Pardesi TV",
-      "group": "India",
-      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
     },
     {
       "title": "Hindi Hits HD",
@@ -1522,19 +1497,9 @@
       "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
     },
     {
-      "title": "Music TV",
-      "group": "Music",
-      "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
-    },
-    {
       "title": "Willow Extra",
       "group": "Sports",
       "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
-    },
-    {
-      "title": "Trace Sport",
-      "group": "Sports",
-      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
     },
     {
       "title": "Bhojpuri Cinema",
@@ -1542,14 +1507,19 @@
       "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
+      "title": "Trace Sport",
+      "group": "Sports",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+      "title": "Music TV",
+      "group": "Music",
+      "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
+    },
+    {
       "title": "Radio BBC",
       "group": "Radio",
       "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
-    },
-    {
-      "title": "30A Music",
-      "group": "Music",
-      "url": "https://30a-tv.com/music.m3u8"
     },
     {
       "title": "Cricket Gold",
@@ -1560,6 +1530,11 @@
       "title": "Rongeen TV",
       "group": "Kids",
       "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "title": "30A Music",
+      "group": "Music",
+      "url": "https://30a-tv.com/music.m3u8"
     },
     {
       "title": "TNT Music",
@@ -5010,11 +4985,6 @@
       "title": "Bangla Vision (720p)",
       "group": "General",
       "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
-    },
-    {
-      "title": "Boishakhi TV",
-      "group": "General",
-      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
     },
     {
       "title": "BTL TV (Netherlands) (1080p)",
