@@ -3,13 +3,18 @@
     "title": "IPTV PLAYLIST",
     "owner": "Dibya Jyoti Mahanta",
     "version": "2.0.0",
-    "generated": "2026-12-23 04:52:14"
+    "generated": "2026-12-23 09:11:41"
   },
   "channels": [
     {
       "title": "Welcome to PlayZ TV",
       "group": "Welcome to PlayZ TV | New App",
       "url": "https://playztv.pages.dev/promo/master.m3u8"
+    },
+    {
+      "title": "3rd ODI - 23 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026",
+      "group": "Live Event",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798031439~acl=/*~id=08415701433249563363534529244919~hmac=5e54aa0068ce29b1a4543ab913692b6cf360816fa9e176495428ec6e7c1407fa"
     },
     {
       "title": "Ekushey TV",
@@ -1472,9 +1477,9 @@
       "url": "https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8"
     },
     {
-      "title": "Pardesi TV",
+      "title": "Sony TV HD",
       "group": "India",
-      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
+      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
       "title": "Horse & Country",
@@ -1482,14 +1487,19 @@
       "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
     },
     {
+      "title": "Hindi Hits HD",
+      "group": "Music",
+      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
+    },
+    {
+      "title": "Pardesi TV",
+      "group": "India",
+      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
+    },
+    {
       "title": "MTRSPT",
       "group": "Sports",
       "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
-    },
-    {
-      "title": "Sony TV HD",
-      "group": "India",
-      "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
     },
     {
       "title": "Trace Sport",
@@ -1497,24 +1507,14 @@
       "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
     },
     {
-      "title": "Willow Extra",
-      "group": "Sports",
-      "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
-    },
-    {
-      "title": "Hindi Hits HD",
-      "group": "Music",
-      "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
-    },
-    {
       "title": "Music TV",
       "group": "Music",
       "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
     },
     {
-      "title": "Radio BBC",
-      "group": "Radio",
-      "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
+      "title": "Willow Extra",
+      "group": "Sports",
+      "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
     },
     {
       "title": "Bhojpuri Cinema",
@@ -1522,14 +1522,19 @@
       "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
-      "title": "Cricket Gold",
-      "group": "Sports",
-      "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
+      "title": "Radio BBC",
+      "group": "Radio",
+      "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
     },
     {
       "title": "30A Music",
       "group": "Music",
       "url": "https://30a-tv.com/music.m3u8"
+    },
+    {
+      "title": "Cricket Gold",
+      "group": "Sports",
+      "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
     },
     {
       "title": "Rongeen TV",
@@ -4877,9 +4882,59 @@
       "url": "https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8yNS8yMDI1IDM6Mzk6MjIgUE0maGFzaF92YWx1ZT1kekJkd0V1ODBVK2h5Ym8vd0M2OUF3PT0mdmFsaWRtaW51dGVzPTQw|Referer=https://statiics.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OC8yNS8yMDI1IDM6Mzk6MjIgUE0maGFzaF92YWx1ZT1kekJkd0V1ODBVK2h5Ym8vd0M2OUF3PT0mdmFsaWRtaW51dGVzPTQw"
     },
     {
-      "title": "Peace TV Bangla (1080p)",
+      "title": "Ananda TV (720p)",
+      "group": "Entertainment",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
+    },
+    {
+      "title": "ATN Bangla (720p)",
+      "group": "General",
+      "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
+    },
+    {
+      "title": "ATN Music (360p)",
+      "group": "Music",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8"
+    },
+    {
+      "title": "Azan TV",
       "group": "Religious",
-      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
+      "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
+    },
+    {
+      "title": "Bangla Vision (720p)",
+      "group": "General",
+      "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
+    },
+    {
+      "title": "BTL TV (Netherlands) (1080p)",
+      "group": "Religious",
+      "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+    },
+    {
+      "title": "Cartoon Network (Pakistan)",
+      "group": "Animation;Kids",
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
+    },
+    {
+      "title": "Channel S (Bangladesh) (720p)",
+      "group": "Culture",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+    },
+    {
+      "title": "DBC News (480p)",
+      "group": "News",
+      "url": "http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8"
+    },
+    {
+      "title": "Disney International HD (1080p)",
+      "group": "Kids",
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
+    },
+    {
+      "title": "Duronto TV (720p)",
+      "group": "Kids",
+      "url": "https://box.bbaria.net/DurontoTV/index.m3u8"
     },
     {
       "title": "Ekhon TV (1080p)",
@@ -4902,24 +4957,9 @@
       "url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
     },
     {
-      "title": "News 21 Bangla TV (1080p)",
-      "group": "News",
-      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
-    },
-    {
-      "title": "Probashi TV News (1080p)",
-      "group": "News",
-      "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
-    },
-    {
-      "title": "Disney International HD (1080p)",
-      "group": "Kids",
-      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
-    },
-    {
-      "title": "BTL TV (1080p)",
-      "group": "Religious",
-      "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+      "title": "Maasranga TV (720p)",
+      "group": "Entertainment",
+      "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
     },
     {
       "title": "Madani Channel Bangla (1080p)",
@@ -4927,39 +4967,19 @@
       "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
     },
     {
-      "title": "Ananda TV (720p)",
-      "group": "Entertainment",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
-    },
-    {
-      "title": "ATN Bangla (720p)",
-      "group": "General",
-      "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
-    },
-    {
-      "title": "Bangla Vision (720p)",
-      "group": "General",
-      "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
-    },
-    {
-      "title": "Channel S (720p)",
-      "group": "Culture",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
-    },
-    {
-      "title": "Duronto TV (720p)",
-      "group": "Kids",
-      "url": "https://box.bbaria.net/DurontoTV/index.m3u8"
-    },
-    {
-      "title": "Maasranga TV (720p)",
-      "group": "Entertainment",
-      "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
-    },
-    {
       "title": "Matribhumi TV (720p)",
       "group": "Undefined",
       "url": "http://live.playmax.live/matribhumi/index.m3u8"
+    },
+    {
+      "title": "Movie Bangla",
+      "group": "Movies",
+      "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
+    },
+    {
+      "title": "My TV (Bangladesh) (480p)",
+      "group": "General",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
     },
     {
       "title": "NAN TV (720p)",
@@ -4967,12 +4987,32 @@
       "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
     },
     {
-      "title": "NTV (720p)",
+      "title": "News 21 Bangla TV (1080p)",
+      "group": "News",
+      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+    },
+    {
+      "title": "Nexus TV (576p)",
+      "group": "General",
+      "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
+    },
+    {
+      "title": "NTV (Bangladesh) (720p)",
       "group": "General",
       "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8"
     },
     {
-      "title": "RTV (720p)",
+      "title": "Peace TV Bangla (1080p)",
+      "group": "Religious",
+      "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8"
+    },
+    {
+      "title": "Probashi TV News (1080p)",
+      "group": "News",
+      "url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
+    },
+    {
+      "title": "RTV (Bangladesh) (720p)",
       "group": "General",
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
     },
@@ -4982,54 +5022,19 @@
       "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8"
     },
     {
-      "title": "Vokta TV (720p)",
-      "group": "General",
-      "url": "https://vokta.raytahost.com/live/voktatv/index.m3u8"
-    },
-    {
       "title": "Star Jalsha HD (720p)",
       "group": "Entertainment",
       "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8"
     },
     {
+      "title": "Vokta TV (720p)",
+      "group": "General",
+      "url": "https://vokta.raytahost.com/live/voktatv/index.m3u8"
+    },
+    {
       "title": "Zee Bangla HD (720p)",
       "group": "Entertainment",
       "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
-    },
-    {
-      "title": "Nexus TV (576p)",
-      "group": "General",
-      "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
-    },
-    {
-      "title": "DBC News (480p)",
-      "group": "News",
-      "url": "http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8"
-    },
-    {
-      "title": "My TV (480p)",
-      "group": "General",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
-    },
-    {
-      "title": "ATN Music (360p)",
-      "group": "Music",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnmusic.stream/playlist.m3u8"
-    },
-    {
-      "title": "Movie Bangla",
-      "group": "Movies",
-      "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
-    },
-    {
-      "title": "Azan TV",
-      "group": "Religious",
-      "url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
-    },
-    {
-      "title": "Cartoon Network",
-      "group": "Animation;Kids",
-      "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
     }
   ]
 }
