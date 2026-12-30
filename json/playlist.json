@@ -3,13 +3,18 @@
     "title": "IPTV PLAYLIST",
     "owner": "Dibya Jyoti Mahanta",
     "version": "2.0.0",
-    "generated": "2026-12-30 02:19:22"
+    "generated": "2026-12-30 07:29:00"
   },
   "channels": [
     {
       "title": "Welcome to PlayZ TV",
       "group": "Welcome to PlayZ TV | New App",
       "url": "https://playztv.pages.dev/promo/master.m3u8"
+    },
+    {
+      "title": "Northern Brave vs Central Hinds - 30 Dec 2026 [ENG] - Women's Super Smash 2026/27",
+      "group": "Live Event",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798634587~acl=/*~id=16362048559586234003178172055892~hmac=30737c05000f414db4ec24296e03ba04c302e33d541ed95e35a3fceb20d486e4"
     },
     {
       "title": "Ekushey TV",
@@ -185,6 +190,16 @@
       "title": "w_300,q_85/Pi1TqZgBNnOkwJLWVggf/posters/0dcd10bb-6e08-42c1-acbf-ab4f408ca91b.png\",[BD] EPL channel 3",
       "group": "[LIVE] BDIX ♛",
       "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/OyEz-ZgBEef-9-uVnhcx/posters/fbca47f9-9ee1-43b1-ae12-d401ab24a030.png\",[BD] EPL Channel 4",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-4/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/6CHi_5gBEef-9-uV-Bx_/posters/ed848f4f-ff79-4a62-80a1-13a1ab75da1e.png\",[BD] EPL Channel 5",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-5/index.m3u8"
     },
     {
       "title": "w_300,q_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp\",[BD] Sony Ten Sports 1 HD",
@@ -1487,6 +1502,11 @@
       "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
     },
     {
+      "title": "Horse & Country",
+      "group": "Sports",
+      "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
       "title": "Sony TV HD",
       "group": "India",
       "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts"
@@ -1502,24 +1522,19 @@
       "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8"
     },
     {
-      "title": "Horse & Country",
-      "group": "Sports",
-      "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8"
-    },
-    {
       "title": "Music TV",
       "group": "Music",
       "url": "http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
     },
     {
-      "title": "Bhojpuri Cinema",
-      "group": "India",
-      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
-    },
-    {
       "title": "Trace Sport",
       "group": "Sports",
       "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+      "title": "Bhojpuri Cinema",
+      "group": "India",
+      "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
       "title": "Radio BBC",
