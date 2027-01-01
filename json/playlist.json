@@ -3,7 +3,7 @@
     "title": "IPTV PLAYLIST",
     "owner": "Dibya Jyoti Mahanta",
     "version": "2.0.0",
-    "generated": "2027-01-01 00:32:05"
+    "generated": "2027-01-01 06:09:46"
   },
   "channels": [
     {
@@ -175,6 +175,26 @@
       "title": "w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/ed9136b9-e132-4839-84ff-3e76de2d7b62.png\",[BD] EPL channel 1",
       "group": "[LIVE] BDIX ♛",
       "url": "https://mprod-cdn.toffeelive.com/live/match-1/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/Mi1QqZgBNnOkwJLWxggo/posters/a0b5bc9c-39b3-4cea-92c5-7554c2a2f7e1.png\",[BD] EPL channel 2",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-2/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/Pi1TqZgBNnOkwJLWVggf/posters/16ce4625-74e2-444f-b316-70546062bb6b.png\",[BD] EPL channel 3",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/OyEz-ZgBEef-9-uVnhcx/posters/8369b510-c5e5-4386-a995-2890d48ed7a6.png\",[BD] EPL Channel 4",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-4/index.m3u8"
+    },
+    {
+      "title": "w_300,q_85/6CHi_5gBEef-9-uV-Bx_/posters/6640f348-8410-45a3-b838-56105b8bf65a.png\",[BD] EPL Channel 5",
+      "group": "[LIVE] BDIX ♛",
+      "url": "https://mprod-cdn.toffeelive.com/live/match-5/index.m3u8"
     },
     {
       "title": "w_300,q_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp\",[BD] Sony Ten Sports 1 HD",
@@ -1437,14 +1457,14 @@
       "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=b75669e4aa0dd58c602b637ab66af304"
     },
     {
-      "title": "RTV (720p)",
-      "group": "Unknown",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
-    },
-    {
       "title": "Deshi TV (720p)",
       "group": "Unknown",
       "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
+    },
+    {
+      "title": "RTV (720p)",
+      "group": "Unknown",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
     },
     {
       "title": "Boishakhi TV",
@@ -1454,12 +1474,17 @@
     {
       "title": "Rajdhani TV (1080p)",
       "group": "Unknown",
-      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
     },
     {
       "title": "Rajdhani TV (1080p)",
       "group": "Unknown",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+    },
+    {
+      "title": "Ekushey TV (480p)",
+      "group": "Unknown",
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8"
     },
     {
       "title": "Bein Sports Extra 2",
@@ -1472,9 +1497,9 @@
       "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8"
     },
     {
-      "title": "Pardesi TV",
-      "group": "India",
-      "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8"
+      "title": "Trace Sport",
+      "group": "Sports",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
     },
     {
       "title": "Horse & Country",
@@ -1502,9 +1527,9 @@
       "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8"
     },
     {
-      "title": "Trace Sport",
+      "title": "Cricket Gold",
       "group": "Sports",
-      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8"
+      "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
     },
     {
       "title": "Radio BBC",
@@ -1512,24 +1537,14 @@
       "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8"
     },
     {
-      "title": "Cricket Gold",
-      "group": "Sports",
-      "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8"
-    },
-    {
-      "title": "30A Music",
-      "group": "Music",
-      "url": "https://30a-tv.com/music.m3u8"
-    },
-    {
       "title": "Rongeen TV",
       "group": "Kids",
       "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
     },
     {
-      "title": "TNT Music",
+      "title": "30A Music",
       "group": "Music",
-      "url": "https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8"
+      "url": "https://30a-tv.com/music.m3u8"
     },
     {
       "title": "📺 Welcome",
@@ -4925,11 +4940,6 @@
       "title": "Ekhon TV (1080p)",
       "group": "Business",
       "url": "https://tplay.live/out/bangladesh/ekhontv.index.m3u8"
-    },
-    {
-      "title": "Ekushey TV (480p)",
-      "group": "News",
-      "url": "https://ekusheyserver.com/etvlivesn.m3u8"
     },
     {
       "title": "Gazi TV (1080p)",
